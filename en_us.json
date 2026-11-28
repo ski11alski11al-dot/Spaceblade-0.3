@@ -1,0 +1,21 @@
+{
+ "item.spaceblade.space_blade": "Space Blade",
+ "entity.spaceblade.afterimage": "Afterimage",
+ "entity.spaceblade.rift_portal": "Rift",
+ "key.categories.spaceblade": "Space Blade",
+ "key.spaceblade.skill1": "Quick: Void Slash",
+ "key.spaceblade.skill2": "Quick: Cosmic Beam",
+ "key.spaceblade.skill3": "Quick: Rift Dash",
+ "key.spaceblade.wheel": "Ability wheel",
+ "ability.spaceblade.0": "Void Slash",
+ "ability.spaceblade.1": "Cosmic Beam",
+ "ability.spaceblade.2": "Rift Dash",
+ "ability.spaceblade.3": "Awakening",
+ "ability.spaceblade.4": "Rift Portal",
+ "tooltip.spaceblade.skill1": "[R] ability wheel, [Right Click] use selected ability",
+ "tooltip.spaceblade.skill2": "Slash 10 / Beam 25 / Dash 15 damage",
+ "tooltip.spaceblade.skill3": "Awakening: +4 blade damage, +3 ability damage, cooldowns /3 for 20s",
+ "tooltip.spaceblade.passive": "Passive: lightning from your back hits nearby creatures for 3 dmg every 10s",
+ "message.spaceblade.cooldown": "Cooldown: %s s",
+ "message.spaceblade.nosafe": "No safe place found, try again"
+}

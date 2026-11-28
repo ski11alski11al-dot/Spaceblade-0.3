@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="spaceblade"
+version="1.1.0"
+displayName="Space Blade"
+description='''
+Пространственный клинок: трескающееся пространство, космос, фиолетовое электричество и три умения.
+'''
+
+[[dependencies.spaceblade]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.spaceblade]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

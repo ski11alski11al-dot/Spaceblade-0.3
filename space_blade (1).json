@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ASA",
+  "ANA",
+  " N "
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  },
+  "S": {
+   "item": "minecraft:nether_star"
+  },
+  "N": {
+   "item": "minecraft:netherite_ingot"
+  }
+ },
+ "result": {
+  "item": "spaceblade:space_blade"
+ }
+}

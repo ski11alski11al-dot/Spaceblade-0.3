@@ -1,0 +1,21 @@
+{
+ "item.spaceblade.space_blade": "Пространственный клинок",
+ "entity.spaceblade.afterimage": "Остаточный образ",
+ "entity.spaceblade.rift_portal": "Разлом",
+ "key.categories.spaceblade": "Пространственный клинок",
+ "key.spaceblade.skill1": "Быстро: Взмах пустоты",
+ "key.spaceblade.skill2": "Быстро: Космический луч",
+ "key.spaceblade.skill3": "Быстро: Рывок",
+ "key.spaceblade.wheel": "Колесо способностей",
+ "ability.spaceblade.0": "Взмах пустоты",
+ "ability.spaceblade.1": "Космический луч",
+ "ability.spaceblade.2": "Рывок сквозь разлом",
+ "ability.spaceblade.3": "Пробуждение",
+ "ability.spaceblade.4": "Портал-разлом",
+ "tooltip.spaceblade.skill1": "[R] колесо способностей, [ПКМ] — выбранная способность",
+ "tooltip.spaceblade.skill2": "Взмах 10 / Луч 25 / Рывок 15 урона",
+ "tooltip.spaceblade.skill3": "Пробуждение: +4 урона меча, +3 урона способностей, КД в 3 раза меньше на 20 с",
+ "tooltip.spaceblade.passive": "Пассивно: раз в 10 с молнии из спины бьют ближайших на 3 урона",
+ "message.spaceblade.cooldown": "Перезарядка: %s с",
+ "message.spaceblade.nosafe": "Не нашлось безопасного места, попробуй ещё раз"
+}
